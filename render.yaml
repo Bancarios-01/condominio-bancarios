@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: condominio-bancarios
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: TORRES
+        value: A,B,C,D
+      - key: ADMIN_EMAIL
+        value: admin@bancarios.com
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_AUTH_TOKEN
+        sync: false
+      - key: SEED_DEMO
+        value: "false"

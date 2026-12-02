@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F70B7">
+<title>Condomínio dos Bancários I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/mark.png" type="image/png">
+<link rel="apple-touch-icon" href="/mark.png">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top" id="top" hidden>
+  <div class="top-in">
+    <div class="brandbox">
+      <img class="brand-chip" src="/mark.png" alt="">
+      <div style="min-width:0">
+        <p class="brand">Bancários I</p>
+        <p class="who" id="who"></p>
+      </div>
+    </div>
+    <button class="ghost small" id="logout" type="button">Sair</button>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<nav class="tabs" id="tabs" hidden aria-label="Navegação principal"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"><div id="dlg-body"></div></dialog>
+<script src="/app.js"></script>
+</body>
+</html>
